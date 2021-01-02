@@ -1,6 +1,6 @@
 # Models Of Switch-Case
 
-**Fun Fact : You Can Use All Of These Together :)) ( Model 6 ).**
+**Fun Fact : You Can Use All Of These Together :)) ( Model 7 ).**
 
 ## Model 1 ( Near Normal Switch-Case )
 ```
@@ -104,7 +104,7 @@ Switch(var).cases({
 })
 ```
 
-# Model 5 ( With A Ready Function And Some Argument And Kwargs. )
+## Model 5 ( With A Ready Function And Some Argument And Kwargs. )
 ```
 a = Switch(var)
 a.cases({
@@ -131,7 +131,32 @@ a.cases({
 })
 ```
 
-# Model 6 ( Dirty Model :/ )
+## Model 6 ( Switch-Case + Enum )
+```
+
+class Colors(Enum):
+    Red = 0
+    Green = 1
+
+color = Colors.Red
+Switch(color).cases({
+    Case(Colors.Red) :
+        """
+            print("Hello Red")
+        """,
+    Case(Colors.Green) :
+        """
+            print("Hello Green")
+        """,
+    Default:
+        """
+            print("Hello Alien :/")
+        """
+})
+
+```
+
+## Model 7 ( Dirty Model :/ )
 ```
 Switch(var).cases({
     Case(5)  : 
