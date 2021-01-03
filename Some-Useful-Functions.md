@@ -259,3 +259,16 @@ Example :
 Returns :
 
     ['Hello My N', 'me Is Arshia']
+
+## exception_create(name)
+
+You Can Make Your Custom Exception Like : 
+```
+a = exception_create("CustomError")
+a("An Error Accured")
+```
+Error That Raise : 
+
+```
+exceptions.CustomError: An Error Accured
+```
