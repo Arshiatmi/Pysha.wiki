@@ -56,12 +56,15 @@ Important Parameters :
 
     _MS_ : Will Be Replaced With [MiliSecond]
 
-## rect(*args,text_color=Fore.RESET,first_line=("=",Fore.RESET),sep=("|",Fore.RESET),last_line=("=",Fore.RESET),distance_up=1,distance_down=1,length=30,p=True)
+## rect(*args, text_color=Fore.RESET, first_line=("=",Fore.RESET), sep=("|",Fore.RESET), last_line=("=",Fore.RESET), distance_up=1, distance_down=1, length=30, p=True)
 
 This Function Will Draw A Rectangle Plus Your Target Text Middle Of It.
+
 Args:
+
     Just Your Texts. You Can Pass It Like rect("hello","Thanks") Or rect("hello\nThanks")
 kwargs:
+
     text_color    ->   Color Of Your Text.
 
     first_line    ->   This Parameter Will Set First Line Character And Color.
