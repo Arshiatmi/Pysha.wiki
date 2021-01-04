@@ -165,6 +165,7 @@ Example :
 Checks If An String Exists Between Two Characters In Another String.
 
 Args :
+
     string ->   A Simple String. (We Need To Check If This String Exists
                     In Another String Or Not) For Example If You Want To Check
                     If 'hello' is between " Characters, You Need To Pass hello
